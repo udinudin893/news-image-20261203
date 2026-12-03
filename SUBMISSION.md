@@ -37,7 +37,8 @@
   `6193568677e4beafc5024fa7919a7d1169d417c6040400acfe0b3e3f4359a598`
 - Repo: https://github.com/udinudin893/news-image-20261203
 - Commit: `news-image-20261203: THE WORLD TODAY front page, Thursday 3 December 2026`
-- Commit hash: (filled by parent after push — see below)
+- Commit hash: `3661718d8ea7afabea3c24f120c5156c9e066482` (entry commit; a
+  follow-up docs commit records this hash in SUBMISSION.md — see repo HEAD)
 - Account: @udinudin893. Entry wallet:
   3D189efmGgTWxjh8QSpDaLuDsLjSBNMKopTteFyvcPyd.
 
